@@ -1,0 +1,108 @@
+/* Tablet */
+@media (max-width: 991.98px) {
+    .what-we-do-grid {
+        --bs-gutter-x: 1.5rem;
+        --bs-gutter-y: 1.5rem;
+    }
+
+    #our-game,
+    #what-we-do,
+    #our-team,
+    #contact-us {
+        padding: 4rem 0;
+    }
+
+    .arrow-btn {
+        width: 56px;
+        height: 56px;
+    }
+
+    /* Mobile/tablet dropdown menu */
+    .navbar-collapse {
+        background-color: var(--dark-bg);
+        margin-top: 1rem;
+        padding: 0.5rem 0;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .navbar-nav .nav-item {
+        border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .navbar-nav .nav-link {
+        padding: 1rem 0;
+    }
+
+    .navbar-collapse .d-flex.align-items-center.gap-3 {
+        flex-direction: column;
+        align-items: stretch !important;
+        gap: 1rem !important;
+        padding-top: 1rem;
+    }
+
+    .navbar-collapse .nav-icon {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        font-size: 1rem;
+    }
+
+    .navbar-collapse .btn-green {
+        width: 100%;
+        text-align: center;
+        padding: 0.85rem;
+    }
+}
+
+/* Mobile */
+@media (max-width: 767.98px) {
+    body {
+        padding-top: 76px;
+    }
+
+    html {
+        scroll-padding-top: 76px;
+    }
+
+    .navbar-collapse {
+        max-height: calc(100vh - 76px);
+        overflow-y: auto;
+    }
+
+    .players-card {
+        left: 10px;
+        bottom: 10px;
+    }
+
+    .section-label {
+        letter-spacing: 0.15em;
+    }
+
+    .section-label::before,
+    .section-label::after {
+        width: 40px;
+    }
+
+    .service-icon {
+        width: 64px;
+        height: 64px;
+        font-size: 1.4rem;
+    }
+
+    .service-title {
+        font-size: 1.1rem;
+    }
+
+    .contact-card {
+        padding: 1.5rem !important;
+    }
+
+    .logo-item {
+        width: 75px;
+        height: 75px;
+    }
+
+    .logos-track {
+        animation: logos-scroll-left 80s linear infinite;
+    }
+}
