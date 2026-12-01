@@ -405,7 +405,7 @@ h6 {
     display: flex;
     gap: 1rem;
     width: max-content;
-    animation: logos-scroll-left 50s linear infinite;
+    animation: logos-scroll-left 60s linear infinite;
 }
 
 .logos-track--right {
